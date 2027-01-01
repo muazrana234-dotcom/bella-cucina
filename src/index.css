@@ -231,3 +231,15 @@ button { cursor: pointer; }
   .review blockquote { font-size: 15px; }
   .footer { padding-inline: max(40px, calc((100% - 1320px)/2)); }
 }
+/* Match the requested 150% desktop reading scale while keeping the page within the viewport. */
+@media (min-width: 1200px) {
+  #root { width: 66.6666667vw; zoom: 1.5; }
+  body { overflow-x: hidden; }
+  .hero { height: min(900px, 61.333svh); }
+  .nav-wrap { width: calc(100% - 48px); gap: 18px; }
+  .logo-mark { font-size: 36px; }
+  .logo strong { font-size: 23px; }
+  .main-nav { gap: clamp(9px, 1vw, 14px); }
+  .main-nav a { font-size: 11px; }
+  .nav-book { padding: 10px 14px; font-size: 10px; }
+}
