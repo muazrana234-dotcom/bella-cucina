@@ -194,3 +194,40 @@ button { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+/* Give the Vercel desktop viewport more presence without enlarging the mobile layout. */
+@media (min-width: 1024px) {
+  .nav-wrap { width: min(1320px, calc(100% - 80px)); height: 90px; }
+  .logo strong { font-size: 28px; }
+  .main-nav a { font-size: 14px; }
+  .nav-book { padding: 14px 22px; font-size: 13px; }
+  .hero { min-height: 720px; height: min(900px, 92svh); }
+  .hero-content { width: min(1320px, calc(100% - 80px)); margin-top: 42px; }
+  .script-label { font-size: 44px; }
+  .hero h1 { font-size: clamp(78px, 8vw, 124px); }
+  .hero-tagline { font-size: 29px; }
+  .hero-copy { font-size: 16px; }
+  .hero-actions { margin-top: 30px; }
+  .button { min-height: 52px; padding-inline: 25px; font-size: 14px; }
+  .story { padding-inline: max(40px, calc((100% - 1320px)/2)); gap: 38px; }
+  .story-photo img { height: 270px; }
+  .story-copy h2, .section-heading h2, .gallery-heading h2, .reviews h2 { font-size: 36px; }
+  .story-copy > p:not(.eyebrow) { font-size: 14px; }
+  .feature h3 { font-size: 18px; }
+  .feature p { font-size: 12px; }
+  .menu-section { padding: 62px max(40px, calc((100% - 1320px)/2)) 50px; }
+  .section-heading h2 { font-size: 40px; }
+  .section-subtitle { font-size: 14px; }
+  .dish-grid { gap: 22px; }
+  .dish-image { height: 220px; }
+  .dish-info { padding: 16px 17px 18px; }
+  .dish-info h3 { font-size: 18px; }
+  .dish-info p { font-size: 12px; }
+  .dish-info strong { font-size: 16px; }
+  .gallery-section { padding: 68px max(40px, calc((100% - 1320px)/2)); }
+  .gallery-grid { gap: 16px; }
+  .gallery-grid img { height: 220px; }
+  .reviews { padding: 48px max(40px, calc((100% - 1320px)/2)); gap: 34px; }
+  .review > img { width: 62px; height: 62px; }
+  .review blockquote { font-size: 15px; }
+  .footer { padding-inline: max(40px, calc((100% - 1320px)/2)); }
+}
